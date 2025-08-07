@@ -1,0 +1,92 @@
+/* Atur background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f7fc;
+}
+
+/* Header */
+header {
+    background-color: #f8263e;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+
+.logo {
+    height: 60px;
+}
+
+.header-content h1 {
+    flex-grow: 1;
+    text-align: left;
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Form Container */
+.new {
+    max-width: 400px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.new h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #f8485e;
+}
+
+/* Form fields */
+table {
+    width: 100%;
+}
+
+td {
+    padding: 10px 0;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Submit button */
+input[type="submit"] {
+    background-color: #f8485e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #e63f52;
+}
